@@ -23,7 +23,7 @@ python-dateutil = "*"
 pygit2 = "*"
 requests = "*"
 tabulate = "*"
-gardenlinux = { git = "https://github.com/gardenlinux/python-gardenlinux-lib.git", tag = "1.0.8" }
+gardenlinux = { git = "https://github.com/gardenlinux/python-gardenlinux-lib.git", tag = "1.1.0" }
 
 [tool.poetry.group.dev.dependencies]
 pytest = "*"
